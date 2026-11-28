@@ -43,5 +43,6 @@ To run the code checks: `python -m unittest discover -s tests`.
 2. **Analyze_Delays.ipynb**: rates by weather condition and airport, plus checks against known events and BTS cause codes.
 3. **Visualize_Analysis.ipynb**: charts from those tables.
 4. **Monthly_Rates_and_Regression.ipynb**: rates by month and the logistic regression.
+5. **Medians_and_Data_Checks.ipynb**: missing-value check, median delays, and the WeatherDelay cross-check.
 
 All tables and charts are saved in `results/`.
