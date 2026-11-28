@@ -37,3 +37,11 @@ The data folder is created automatically and stays off GitHub. Each teammate dow
 The notebook now includes reported rain, snow, fog, and other weather conditions, plus one-hour precipitation amounts. A weather report can have measurements even when its condition codes are blank. See the [weather code guide](docs/weather_codes.md) for how to read these columns.
 
 To run the code checks: `python -m unittest discover -s tests`.
+
+## Run order
+1. **Prepare_Data.ipynb**: downloads, cleans, and matches the data.
+2. **Analyze_Delays.ipynb**: rates by weather condition and airport, plus checks against known events and BTS cause codes.
+3. **Visualize_Analysis.ipynb**: charts from those tables.
+4. **Monthly_Rates_and_Regression.ipynb**: rates by month and the logistic regression.
+
+All tables and charts are saved in `results/`.

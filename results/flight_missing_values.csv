@@ -1,0 +1,20 @@
+column,blank,blank_%,unexpected_blank,when a blank is expected
+FlightDate,0,0.0,0,Should never be blank
+Reporting_Airline,0,0.0,0,Should never be blank
+Flight_Number_Reporting_Airline,0,0.0,0,Should never be blank
+Origin,0,0.0,0,Should never be blank
+Dest,0,0.0,0,Should never be blank
+CRSDepTime,0,0.0,0,Should never be blank
+DepTime,1869,1.28,0,Cancelled flights never departed
+DepDelay,1883,1.29,0,Cancelled flights never departed
+DepDel15,1883,1.29,0,Cancelled flights never departed
+ArrDelay,2253,1.54,0,Cancelled and diverted flights have no arrival delay
+Cancelled,0,0.0,0,Should never be blank
+CancellationCode,144057,98.68,0,Only cancelled flights have a cancellation code
+Diverted,0,0.0,0,Should never be blank
+Distance,0,0.0,0,Should never be blank
+WeatherDelay,118910,81.46,0,Causes are recorded only for flights 15+ min late on arrival
+CarrierDelay,118910,81.46,0,Causes are recorded only for flights 15+ min late on arrival
+NASDelay,118910,81.46,0,Causes are recorded only for flights 15+ min late on arrival
+SecurityDelay,118910,81.46,0,Causes are recorded only for flights 15+ min late on arrival
+LateAircraftDelay,118910,81.46,0,Causes are recorded only for flights 15+ min late on arrival

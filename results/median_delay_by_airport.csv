@@ -1,0 +1,5 @@
+,departed,median_delay_min,low,high,late_flights,median_if_late_min,if_late_low,if_late_high
+BNA,98947,-1.0,-1.0,-1.0,20054,38.0,37.0,39.0
+CHA,6768,-3.0,-4.0,-3.0,1262,45.0,42.0,49.0
+MEM,22318,-3.0,-3.0,-3.0,3770,43.0,42.0,45.0
+TYS,16024,-5.0,-5.0,-5.0,2669,46.0,44.0,48.0

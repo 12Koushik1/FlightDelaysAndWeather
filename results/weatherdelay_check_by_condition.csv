@@ -1,0 +1,12 @@
+,late_flights,with_weather_minutes_%,low,high,with_nas_minutes_%
+No condition reported,23342,3.31,3.09,3.55,48.14
+Thunderstorm,709,45.42,41.79,49.1,54.02
+Snow,307,43.65,38.21,49.24,91.53
+Freezing rain or ice pellets,23,26.09,12.55,46.47,91.3
+Fog,142,23.94,17.67,31.59,66.2
+Heavy rain (>7.6 mm/hr),140,34.29,26.94,42.47,51.43
+Rain,2133,16.36,14.85,17.99,51.66
+Drizzle,80,5.0,1.96,12.16,56.25
+Mist,1639,18.97,17.15,20.95,59.0
+IFR or worse,1445,16.89,15.04,18.9,60.28
+Strong wind (20+ kt),150,17.33,12.11,24.19,51.33
