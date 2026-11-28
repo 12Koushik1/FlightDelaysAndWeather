@@ -1,0 +1,5 @@
+group,flights,cancelled,snow_reported,cancelled_with_snow,thunderstorm_reported
+All matched flights,145728,1921,573,220,1259
+Previously excluded (trace excluded),17099,401,407,140,820
+Recovered by accepting trace,6913,235,311,98,240
+Still excluded after trace correction,10186,166,96,42,580

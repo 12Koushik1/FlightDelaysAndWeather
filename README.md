@@ -42,7 +42,11 @@ To run the code checks: `python -m unittest discover -s tests`.
 1. **Prepare_Data.ipynb**: downloads, cleans, and matches the data.
 2. **Analyze_Delays.ipynb**: rates by weather condition and airport, plus checks against known events and BTS cause codes.
 3. **Visualize_Analysis.ipynb**: charts from those tables.
-4. **Monthly_Rates_and_Regression.ipynb**: rates by month and the logistic regression.
-5. **Medians_and_Data_Checks.ipynb**: missing-value check, median delays, and the WeatherDelay cross-check.
+4. **Monthly_Rates_and_Regression.ipynb**: rates by month, the logistic regression, and a comparison showing how missing precipitation affects the results.
+5. **Medians_and_Data_Checks.ipynb**: missing-value check, median delays, the WeatherDelay cross-check, and six checks against the original BTS/NOAA rows.
 
 All tables and charts are saved in `results/`.
+
+Missing weather measurements stay unknown. Trace precipitation counts as below the heavy-rain cutoff, but its exact amount stays blank. The regression notebook reports excluded flights and compares results with and without the precipitation predictor. See the [weather code guide](docs/weather_codes.md) for details.
+
+Low visibility and low ceiling are shown separately in the analysis and median tables. These groups can overlap. The regression keeps the combined IFR category. Source-check evidence is saved in `results/source_spot_checks.csv`.

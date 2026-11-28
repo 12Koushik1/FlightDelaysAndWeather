@@ -1,0 +1,289 @@
+example,airport,flight_id,flight_source_file,flight_source_row,weather_source_file,weather_source_row,field,source_value,prepared_value,passed
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,FlightDate,2024-01-13,2024-01-13,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,Reporting_Airline,9E,9E,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,Flight_Number_Reporting_Airline,4808,4808,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,Origin,BNA,BNA,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,Dest,LGA,LGA,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,CRSDepTime,1400,1400,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,DepTime,1355,1355.0,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,DepDelay,-5.00,-5.0,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,DepDel15,0.00,0.0,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,ArrDelay,-12.00,-12.0,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,Cancelled,0.00,0.0,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,CancellationCode,,,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,Diverted,0.00,0.0,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,Distance,764.00,764.0,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,WeatherDelay,,,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,CarrierDelay,,,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,NASDelay,,,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,SecurityDelay,,,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,LateAircraftDelay,,,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,WND_raw,"230,5,N,0036,5","230,5,N,0036,5",True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,TMP_raw,"+0056,5","+0056,5",True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,DEW_raw,"-0072,5","-0072,5",True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,VIS_raw,"016093,5,N,5","016093,5,N,5",True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,CIG_raw,"22000,5,9,N","22000,5,9,N",True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,AA1_raw,"01,0000,9,5","01,0000,9,5",True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,AW1_raw,,,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,AW2_raw,,,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,AW3_raw,,,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,AW4_raw,,,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,MW1_raw,,,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,MW2_raw,,,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,MW3_raw,,,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,MW4_raw,,,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,MW5_raw,,,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,MW6_raw,,,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,MW7_raw,,,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,STATION,72327013897,72327013897.0,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,REPORT_TYPE,FM-15,FM-15,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,temperature_c,5.6,5.6,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,dewpoint_c,-7.2,-7.2,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,wind_speed_mps,3.6,3.6,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,visibility_m,16093.0,16093.0,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,ceiling_m,22000.0,22000.0,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,scheduled_departure_utc,2024-01-13 20:00:00+00:00,2024-01-13 20:00:00+00:00,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,weather_time_utc,2024-01-13 19:53:00+00:00,2024-01-13 19:53:00+00:00,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,weather_age_minutes,7.0,7.0,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,within_90_minutes_before_departure,True,True,True
+BNA,BNA,1,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,116,BNA_2024.csv,512,latest_eligible_report_time,2024-01-13 19:53:00+00:00,2024-01-13 19:53:00+00:00,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,FlightDate,2024-01-02,2024-01-02,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,Reporting_Airline,9E,9E,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,Flight_Number_Reporting_Airline,4812,4812,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,Origin,MEM,MEM,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,Dest,LGA,LGA,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,CRSDepTime,1255,1255,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,DepTime,1251,1251.0,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,DepDelay,-4.00,-4.0,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,DepDel15,0.00,0.0,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,ArrDelay,-21.00,-21.0,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,Cancelled,0.00,0.0,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,CancellationCode,,,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,Diverted,0.00,0.0,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,Distance,963.00,963.0,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,WeatherDelay,,,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,CarrierDelay,,,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,NASDelay,,,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,SecurityDelay,,,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,LateAircraftDelay,,,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,WND_raw,"310,5,N,0021,5","310,5,N,0021,5",True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,TMP_raw,"+0072,5","+0072,5",True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,DEW_raw,"-0028,5","-0028,5",True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,VIS_raw,"016093,5,N,5","016093,5,N,5",True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,CIG_raw,"06096,5,M,N","06096,5,M,N",True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,AA1_raw,"01,0000,9,5","01,0000,9,5",True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,AW1_raw,,,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,AW2_raw,,,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,AW3_raw,,,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,AW4_raw,,,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,MW1_raw,,,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,MW2_raw,,,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,MW3_raw,,,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,MW4_raw,,,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,MW5_raw,,,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,MW6_raw,,,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,MW7_raw,,,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,STATION,72334013893,72334013893.0,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,REPORT_TYPE,FM-15,FM-15,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,temperature_c,7.2,7.2,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,dewpoint_c,-2.8,-2.8,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,wind_speed_mps,2.1,2.1,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,visibility_m,16093.0,16093.0,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,ceiling_m,6096.0,6096.0,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,scheduled_departure_utc,2024-01-02 18:55:00+00:00,2024-01-02 18:55:00+00:00,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,weather_time_utc,2024-01-02 18:54:00+00:00,2024-01-02 18:54:00+00:00,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,weather_age_minutes,1.0,1.0,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,within_90_minutes_before_departure,True,True,True
+MEM,MEM,4,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,170,MEM_2024.csv,69,latest_eligible_report_time,2024-01-02 18:54:00+00:00,2024-01-02 18:54:00+00:00,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,FlightDate,2024-01-14,2024-01-14,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,Reporting_Airline,9E,9E,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,Flight_Number_Reporting_Airline,4911,4911,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,Origin,TYS,TYS,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,Dest,ATL,ATL,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,CRSDepTime,1559,1559,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,DepTime,1554,1554.0,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,DepDelay,-5.00,-5.0,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,DepDel15,0.00,0.0,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,ArrDelay,-18.00,-18.0,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,Cancelled,0.00,0.0,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,CancellationCode,,,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,Diverted,0.00,0.0,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,Distance,152.00,152.0,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,WeatherDelay,,,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,CarrierDelay,,,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,NASDelay,,,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,SecurityDelay,,,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,LateAircraftDelay,,,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,WND_raw,"270,5,N,0062,5","270,5,N,0062,5",True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,TMP_raw,"+0056,5","+0056,5",True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,DEW_raw,"-0039,5","-0039,5",True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,VIS_raw,"016093,5,N,5","016093,5,N,5",True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,CIG_raw,"06096,5,M,N","06096,5,M,N",True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,AA1_raw,"01,0000,9,5","01,0000,9,5",True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,AW1_raw,,,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,AW2_raw,,,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,AW3_raw,,,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,AW4_raw,,,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,MW1_raw,,,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,MW2_raw,,,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,MW3_raw,,,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,MW4_raw,,,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,MW5_raw,,,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,MW6_raw,,,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,MW7_raw,,,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,STATION,72326013891,72326013891.0,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,REPORT_TYPE,FM-15,FM-15,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,temperature_c,5.6,5.6,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,dewpoint_c,-3.9,-3.9,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,wind_speed_mps,6.2,6.2,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,visibility_m,16093.0,16093.0,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,ceiling_m,6096.0,6096.0,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,scheduled_departure_utc,2024-01-14 20:59:00+00:00,2024-01-14 20:59:00+00:00,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,weather_time_utc,2024-01-14 20:53:00+00:00,2024-01-14 20:53:00+00:00,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,weather_age_minutes,6.0,6.0,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,within_90_minutes_before_departure,True,True,True
+TYS,TYS,42,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1635,TYS_2024.csv,540,latest_eligible_report_time,2024-01-14 20:53:00+00:00,2024-01-14 20:53:00+00:00,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,FlightDate,2024-01-21,2024-01-21,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,Reporting_Airline,9E,9E,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,Flight_Number_Reporting_Airline,4983,4983,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,Origin,CHA,CHA,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,Dest,ATL,ATL,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,CRSDepTime,1511,1511,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,DepTime,1547,1547.0,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,DepDelay,36.00,36.0,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,DepDel15,1.00,1.0,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,ArrDelay,27.00,27.0,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,Cancelled,0.00,0.0,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,CancellationCode,,,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,Diverted,0.00,0.0,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,Distance,106.00,106.0,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,WeatherDelay,0.00,0.0,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,CarrierDelay,9.00,9.0,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,NASDelay,0.00,0.0,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,SecurityDelay,0.00,0.0,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,LateAircraftDelay,18.00,18.0,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,WND_raw,"340,5,N,0021,5","340,5,N,0021,5",True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,TMP_raw,"+0000,5","+0000,5",True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,DEW_raw,"-0133,5","-0133,5",True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,VIS_raw,"016093,5,N,5","016093,5,N,5",True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,CIG_raw,"22000,5,9,N","22000,5,9,N",True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,AA1_raw,"01,0000,9,5","01,0000,9,5",True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,AW1_raw,,,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,AW2_raw,,,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,AW3_raw,,,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,AW4_raw,,,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,MW1_raw,,,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,MW2_raw,,,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,MW3_raw,,,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,MW4_raw,,,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,MW5_raw,,,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,MW6_raw,,,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,MW7_raw,,,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,STATION,72324013882,72324013882.0,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,REPORT_TYPE,FM-15,FM-15,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,temperature_c,0.0,0.0,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,dewpoint_c,-13.3,-13.3,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,wind_speed_mps,2.1,2.1,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,visibility_m,16093.0,16093.0,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,ceiling_m,22000.0,22000.0,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,scheduled_departure_utc,2024-01-21 20:11:00+00:00,2024-01-21 20:11:00+00:00,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,weather_time_utc,2024-01-21 19:53:00+00:00,2024-01-21 19:53:00+00:00,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,weather_age_minutes,18.0,18.0,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,within_90_minutes_before_departure,True,True,True
+CHA,CHA,122,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,4002,CHA_2024.csv,847,latest_eligible_report_time,2024-01-21 19:53:00+00:00,2024-01-21 19:53:00+00:00,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,FlightDate,2024-01-15,2024-01-15,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,Reporting_Airline,9E,9E,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,Flight_Number_Reporting_Airline,4915,4915,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,Origin,TYS,TYS,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,Dest,LGA,LGA,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,CRSDepTime,1637,1637,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,DepTime,,,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,DepDelay,,,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,DepDel15,,,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,ArrDelay,,,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,Cancelled,1.00,1.0,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,CancellationCode,B,B,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,Diverted,0.00,0.0,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,Distance,647.00,647.0,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,WeatherDelay,,,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,CarrierDelay,,,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,NASDelay,,,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,SecurityDelay,,,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,LateAircraftDelay,,,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,WND_raw,"340,5,N,0015,5","340,5,N,0015,5",True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,TMP_raw,"-0011,5","-0011,5",True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,DEW_raw,"-0017,5","-0017,5",True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,VIS_raw,"003219,5,N,5","003219,5,N,5",True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,CIG_raw,"00152,5,M,N","00152,5,M,N",True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,AA1_raw,,,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,AW1_raw,"10,5","10,5",True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,AW2_raw,"71,5","71,5",True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,AW3_raw,,,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,AW4_raw,,,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,MW1_raw,"71,5","71,5",True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,MW2_raw,,,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,MW3_raw,,,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,MW4_raw,,,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,MW5_raw,,,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,MW6_raw,,,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,MW7_raw,,,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,STATION,72326013891,72326013891.0,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,REPORT_TYPE,FM-16,FM-16,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,temperature_c,-1.1,-1.1,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,dewpoint_c,-1.7,-1.7,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,wind_speed_mps,1.5,1.5,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,visibility_m,3219.0,3219.0,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,ceiling_m,152.0,152.0,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,scheduled_departure_utc,2024-01-15 21:37:00+00:00,2024-01-15 21:37:00+00:00,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,weather_time_utc,2024-01-15 21:19:00+00:00,2024-01-15 21:19:00+00:00,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,weather_age_minutes,18.0,18.0,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,within_90_minutes_before_departure,True,True,True
+Snow cancellation,TYS,48,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,1748,TYS_2024.csv,606,latest_eligible_report_time,2024-01-15 21:19:00+00:00,2024-01-15 21:19:00+00:00,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,FlightDate,2024-01-15,2024-01-15,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,Reporting_Airline,9E,9E,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,Flight_Number_Reporting_Airline,4865,4865,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,Origin,MEM,MEM,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,Dest,LGA,LGA,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,CRSDepTime,0625,625,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,DepTime,0743,743.0,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,DepDelay,78.00,78.0,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,DepDel15,1.00,1.0,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,ArrDelay,197.00,197.0,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,Cancelled,0.00,0.0,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,CancellationCode,,,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,Diverted,0.00,0.0,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,Distance,963.00,963.0,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,WeatherDelay,78.00,78.0,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,CarrierDelay,0.00,0.0,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,NASDelay,119.00,119.0,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,SecurityDelay,0.00,0.0,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,LateAircraftDelay,0.00,0.0,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,WND_raw,"010,5,N,0051,5","010,5,N,0051,5",True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,TMP_raw,"-0117,5","-0117,5",True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,DEW_raw,"-0139,5","-0139,5",True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,VIS_raw,"003219,5,N,5","003219,5,N,5",True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,CIG_raw,"00610,5,M,N","00610,5,M,N",True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,AA1_raw,"01,0000,2,1","01,0000,2,1",True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,AW1_raw,"10,5","10,5",True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,AW2_raw,"71,5","71,5",True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,AW3_raw,,,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,AW4_raw,,,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,MW1_raw,"71,5","71,5",True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,MW2_raw,,,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,MW3_raw,,,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,MW4_raw,,,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,MW5_raw,,,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,MW6_raw,,,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,MW7_raw,,,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,STATION,72334013893,72334013893.0,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,REPORT_TYPE,FM-16,FM-16,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,temperature_c,-11.7,-11.7,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,dewpoint_c,-13.9,-13.9,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,wind_speed_mps,5.1,5.1,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,visibility_m,3219.0,3219.0,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,ceiling_m,610.0,610.0,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,scheduled_departure_utc,2024-01-15 12:25:00+00:00,2024-01-15 12:25:00+00:00,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,weather_time_utc,2024-01-15 12:11:00+00:00,2024-01-15 12:11:00+00:00,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,weather_age_minutes,14.0,14.0,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,within_90_minutes_before_departure,True,True,True
+Trace precipitation,MEM,29,On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv,758,MEM_2024.csv,617,latest_eligible_report_time,2024-01-15 12:11:00+00:00,2024-01-15 12:11:00+00:00,True
