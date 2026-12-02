@@ -4,8 +4,8 @@
 Dep. Variable:              Cancelled   No. Observations:               135542
 Model:                          Logit   Df Residuals:                   135482
 Method:                           MLE   Df Model:                           59
-Date:                Sat, 28 Nov 2026   Pseudo R-squ.:                  0.1422
-Time:                        16:12:54   Log-Likelihood:                -8039.4
+Date:                Tue, 01 Dec 2026   Pseudo R-squ.:                  0.1422
+Time:                        22:01:55   Log-Likelihood:                -8039.4
 converged:                       True   LL-Null:                       -9372.2
 Covariance Type:              cluster   LLR p-value:                     0.000
 ===============================================================================================
@@ -79,8 +79,8 @@ strong_wind                     1.3010      0.297      4.378      0.000       0.
 Dep. Variable:     departure_delayed_15min   No. Observations:               133787
 Model:                               Logit   Df Residuals:                   133727
 Method:                                MLE   Df Model:                           59
-Date:                     Sat, 28 Nov 2026   Pseudo R-squ.:                 0.09182
-Time:                             16:12:55   Log-Likelihood:                -59082.
+Date:                     Tue, 01 Dec 2026   Pseudo R-squ.:                 0.09182
+Time:                             22:01:58   Log-Likelihood:                -59082.
 converged:                            True   LL-Null:                       -65055.
 Covariance Type:                   cluster   LLR p-value:                     0.000
 ===============================================================================================
